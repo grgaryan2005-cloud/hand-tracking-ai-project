@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+README.md
+# Hand Tracking AI
+
+Real-time hand tracking using Python, OpenCV, and MediaPipe.
+
+## Features
+- Detects hands in real-time
+- Draws landmarks on fingers
+- Can be extended for finger counting, gesture control, and virtual mouse
+
+## Requirements
+- Python 3.11+
+- OpenCV
+- MediaPipe
+
+## How to Run
+```bash
+python hand_tracking.py
+=======
+# hand-tracking-ai-project
+Real-time hand tracking using OpenCV and MediaPipe  Detects fingers and hand gestures for AI projects.
+>>>>>>> 856560d9860ae22292b949e0515b8e214c23199f
